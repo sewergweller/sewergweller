@@ -1,5 +1,5 @@
 # About me
-I'm a Computer Engineering student living abroad (hopefully permanently) and just trying to get by.
+I'm a Computer Science Master's student living abroad (hopefully permanently) and just trying to get by.
 
 This is my personal account where I post abhorrent creations that should never be anywhere near my real
 name, like anything Linux-related.
